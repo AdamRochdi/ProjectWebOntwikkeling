@@ -1,0 +1,162 @@
+body {
+  background-color: #e0dac0;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Header */
+nav {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  background-color: #333333;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+nav li {
+  margin-bottom: 10px;
+  color: #f6e3e1;
+}
+nav a {
+  border-radius: 15%;
+}
+
+.header-top,
+footer {
+  background-color: #1b263b;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* Fonts */
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", sans-serif;
+}
+
+h1 {
+  font-size: 30px;
+  color: #e0dac0;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 5px;
+  color: #1b263b;
+  font-weight: bold;
+}
+
+h3 {
+  color: #1b263b;
+  font-size: 17px;
+}
+
+p {
+  color: #333333;
+}
+
+/* Buttons */
+button {
+  background-color: #333333;
+  color: #f6e3e1;
+  padding: 10px;
+  border-radius: 10px;
+  width: 60px;
+}
+
+a:hover {
+  color: #d4af37;
+}
+
+/* Footer */
+
+footer p {
+  font-weight: bold;
+  color: #e0dac0;
+}
+
+/* Articles */
+
+article {
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: center;
+  color: #1b263b;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.article1 {
+  background-image: url(../assets/images/Intense.png);
+}
+.article2 {
+  background-image: url(../assets/images/Versace.png);
+}
+.article3 {
+  background-image: url(../assets/images/You.png);
+}
+
+.article4 {
+  background-image: url(../assets/images/Gentleman.png);
+}
+
+.article5 {
+  background-image: url(../assets/images/LeBeau.png);
+}
+
+.article6 {
+  background-image: url(../assets/images/BleuChanel.png);
+}
+
+.Products {
+  margin: 10px;
+  padding: 10px;
+}
+
+.card {
+  border-radius: 10px;
+  padding: 1px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: rgba(253, 253, 253, 0.7);
+}
+
+.card p,
+li i {
+  position: relative;
+  top: -200px;
+  left: 120px;
+}
+
+li {
+  list-style: none;
+}
+
+i {
+  background-color: rgba(51, 51, 51, 0.9);
+  padding: 8px;
+  border-radius: 25%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  color: #e0dac0;
+}
+
+.link {
+  display: block;
+  text-decoration: none;
+}
+
+hr {
+  border: solid black 1px;
+  box-shadow: rgb(0, 0, 0, 08);
+}

@@ -1,0 +1,48 @@
+.detail-card {
+  background-color: white;
+  margin: 20px;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-areas:
+    "h2 h2"
+    "h3 h3"
+    "content content"
+    "img img"
+    "card-footer card-footer";
+  grid-template-columns: 2fr 2fr;
+  gap: 12px;
+  border-radius: 10px;
+}
+
+h2 {
+  grid-area: h2;
+  text-align: center;
+}
+h3 {
+  grid-area: h3;
+  padding-left: 2px;
+  color: #1b263b;
+}
+
+.detail-card img {
+  grid-area: img;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.detail-card .content {
+  grid-area: content;
+  align-self: right;
+}
+
+.detail-card .card-footer {
+  grid-area: card-footer;
+  justify-self: center;
+}
+
+li {
+  padding: 4px;
+}

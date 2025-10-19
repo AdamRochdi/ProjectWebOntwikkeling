@@ -1,0 +1,44 @@
+/*Intro + Artikels */
+.Intro {
+  text-align: center;
+  color: #1b263b;
+  background-color: #fdfdfd;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 40px 20px;
+  margin: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Bio-card */
+
+.bio-card {
+  border-radius: 10px;
+  background-color: #fdfdfd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 20px 20px;
+  margin: 20px;
+  margin-top: 30px;
+  text-align: center;
+  position: relative;
+  border-radius: 10px;
+}
+
+.profiel-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 3px solid rebeccapurple;
+  padding: 3px;
+
+  position: absolute;
+  top: -50px;
+  left: 50%;
+}
+
+h2 {
+  margin-top: -100px;
+}
